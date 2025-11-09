@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <title>Login - ARAM Statistik</title>
+    <style>
+      body { font-family: Arial, sans-serif; background:#121212; color:#eee; display:flex; align-items:center; justify-content:center; height:100vh; }
+      .card { background:#1a1a1a; padding:20px; border-radius:8px; width:320px; text-align:center; }
+      input { width:90%; padding:8px; margin:6px 0; border-radius:4px; border:none; }
+      button { padding:8px 12px; border-radius:4px; border:none; background:#00bcd4; color:#fff; cursor:pointer; }
+      .error { color:#ff6b6b; margin-bottom:8px; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h2>Login</h2>
+      {% if error %}
+        <div class="error">{{ error }}</div>
+      {% endif %}
+      <form method="post">
+        <input name="username" placeholder="Benutzername" required><br>
+        <input name="password" type="password" placeholder="Passwort" required><br>
+        <button type="submit">Einloggen</button>
+      </form>
+    </div>
+  </body>
+</html>
